@@ -1,0 +1,11 @@
+resiko_kredit.xlsx
+proses_inferensi.png
+perbandingan_metode.png
+membership_functions.png
+hasil_analisis.png
+defuzzifikasi.png
+peringkat.xlsx
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
